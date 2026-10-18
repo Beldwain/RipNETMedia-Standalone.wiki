@@ -61,23 +61,23 @@ network (NAS).
 
 Open **Settings** and click **Export settings**. Keep that file safe (it contains your
 API keys, so keep it private). After reinstalling, use **Import settings…** to restore
-everything. See **[Your settings & backups](Standalone-Settings-and-Backups)**.
+everything. See **[Your settings & backups](/Beldwain/RipNETMedia-Standalone/wiki/Standalone‐Settings‐and‐Backups)**.
 
 ### Why did Windows warn me when I installed it?
 
 RipNETMedia isn't code-signed yet, so Windows shows a **"Windows protected your PC"**
 message for new apps. It's expected — click **More info → Run anyway**. See
-**[Installing](Standalone-Installing)**.
+**[Installing](/Beldwain/RipNETMedia-Standalone/wiki/Standalone‐Installing)**.
 
 ### A disc I already ripped shows up again — what do I do?
 
 That's **Duplicate Review**: RipNETMedia noticed the title is already on your NAS or in
 your library and paused before copying. Open the job and pick **Copy Anyway**,
 **Replace Existing**, **Save as Edition**, or **Cancel**. See
-**[Ripping your first disc](Standalone-Ripping-Your-First-Disc)**.
+**[Ripping your first disc](/Beldwain/RipNETMedia-Standalone/wiki/Standalone‐Ripping‐Your‐First‐Disc)**.
 
 ### Something went wrong — how do I report it?
 
 Go to **About → Download diagnostics** and attach the `.zip` to your report. It leaves
 your API keys out, so it's safe to share. See
-**[Fixing problems](Standalone-Troubleshooting)**.
+**[Fixing problems](/Beldwain/RipNETMedia-Standalone/wiki/Standalone‐Troubleshooting)**.
