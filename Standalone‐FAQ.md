@@ -14,7 +14,7 @@ app.)
 
 RipNETMedia Standalone is **free for your own personal, non-commercial use** on
 computers you own or control. **Business or commercial use needs a separate written
-licence.** You also may **not** copy, resell, re-host or redistribute RipNETMedia
+license.** You also may **not** copy, resell, re-host or redistribute RipNETMedia
 itself — please point others to the official download page instead.
 
 ### What about the ripping tools — are those free?
