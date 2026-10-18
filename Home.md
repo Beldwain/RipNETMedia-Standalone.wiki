@@ -19,12 +19,12 @@ order.
 
 | Guide | What it covers |
 |---|---|
-| [Installing](Standalone-Installing) | Download, the Windows "protected your PC → Run anyway" step, the licence, and finding the tray icon. |
-| [First-time setup](Standalone-First-Time-Setup) | The 8-step setup wizard, walked through one screen at a time. |
-| [Ripping your first disc](Standalone-Ripping-Your-First-Disc) | Insert a disc, watch the job, where files go, and Duplicate Review. |
-| [Your settings & backups](Standalone-Settings-and-Backups) | Export/import settings, media-server naming, re-running setup, the MakeMKV key. |
-| [Fixing problems](Standalone-Troubleshooting) | Service, discs, keys, stuck copies, diagnostics, and logs. |
-| [FAQ](Standalone-FAQ) | Is it legal? Does it cost money? Plex/Jellyfin, MP3, and more. |
+| [Installing](../Standalone-Installing) | Download, the Windows "protected your PC → Run anyway" step, the licence, and finding the tray icon. |
+| [First-time setup](../Standalone-First-Time-Setup) | The 8-step setup wizard, walked through one screen at a time. |
+| [Ripping your first disc](../Standalone-Ripping-Your-First-Disc) | Insert a disc, watch the job, where files go, and Duplicate Review. |
+| [Your settings & backups](../Standalone-Settings-and-Backups) | Export/import settings, media-server naming, re-running setup, the MakeMKV key. |
+| [Fixing problems](../Standalone-Troubleshooting) | Service, discs, keys, stuck copies, diagnostics, and logs. |
+| [FAQ](../Standalone-FAQ) | Is it legal? Does it cost money? Plex/Jellyfin, MP3, and more. |
 
 ---
 
