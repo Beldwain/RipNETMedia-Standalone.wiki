@@ -51,7 +51,7 @@ RipNETMedia uses a few small helper programs. The screen shows which ones were f
   install.
 - **MakeMKV** — needed only for **DVDs and Blu-rays**. Its licence does not let us
   include it, so you install it yourself. It is free to use during its beta (see the
-  note about the beta key in **[Fixing problems](/Beldwain/RipNETMedia-Standalone/wiki/Standalone-Troubleshooting)**), or
+  note about the beta key in **[Fixing problems](/Beldwain/RipNETMedia-Standalone/wiki/Standalone‐Troubleshooting)**), or
   you can buy a licence. Download it from **https://www.makemkv.com/**.
 - **HandBrake** — optional. It makes video files smaller. Without it you simply keep
   the full-size video. Download from **https://handbrake.fr/** if you want it.
@@ -165,5 +165,5 @@ You are ready. Click **Go to the dashboard**.
 ![Wizard step 8 – All set](https://github.com/user-attachments/assets/46dd1ae7-500d-450a-9420-4a8d0ed8e60f)
 
 
-Next: **[Ripping your first disc](/Beldwain/RipNETMedia-Standalone/wiki/Standalone-Ripping-Your-First-Disc)**.
+Next: **[Ripping your first disc](/Beldwain/RipNETMedia-Standalone/wiki/Standalone‐Ripping‐Your‐First‐Disc)**.
 
