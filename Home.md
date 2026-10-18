@@ -19,12 +19,12 @@ order.
 
 | Guide | What it covers |
 |---|---|
-| [Installing](/wiki/Standalone‐Installing) | Download, the Windows "protected your PC → Run anyway" step, the license, and finding the tray icon. |
-| [First-time setup](/wiki/Standalone-First-Time-Setup) | The 8-step setup wizard, walked through one screen at a time. |
-| [Ripping your first disc](/wiki/Standalone-Ripping-Your-First-Disc) | Insert a disc, watch the job, where files go, and Duplicate Review. |
-| [Your settings & backups](/wiki/Standalone-Settings-and-Backups) | Export/import settings, media-server naming, re-running setup, the MakeMKV key. |
-| [Fixing problems](/wiki/Standalone-Troubleshooting) | Service, discs, keys, stuck copies, diagnostics, and logs. |
-| [FAQ](/wiki/Standalone-FAQ) | Is it legal? Does it cost money? Plex/Jellyfin, MP3, and more. |
+| [Installing](/Beldwain/RipNETMedia-Standalone/wiki/Standalone‐Installing) | Download, the Windows "protected your PC → Run anyway" step, the license, and finding the tray icon. |
+| [First-time setup](/Beldwain/RipNETMedia-Standalone/wiki/Standalone-First-Time-Setup) | The 8-step setup wizard, walked through one screen at a time. |
+| [Ripping your first disc](/Beldwain/RipNETMedia-Standalone/wiki/Standalone-Ripping-Your-First-Disc) | Insert a disc, watch the job, where files go, and Duplicate Review. |
+| [Your settings & backups](/Beldwain/RipNETMedia-Standalone/wiki/Standalone-Settings-and-Backups) | Export/import settings, media-server naming, re-running setup, the MakeMKV key. |
+| [Fixing problems](/Beldwain/RipNETMedia-Standalone/wiki/Standalone-Troubleshooting) | Service, discs, keys, stuck copies, diagnostics, and logs. |
+| [FAQ](/Beldwain/RipNETMedia-Standalone/wiki/Standalone-FAQ) | Is it legal? Does it cost money? Plex/Jellyfin, MP3, and more. |
 
 ---
 
@@ -37,7 +37,7 @@ order.
   **different edition** (Director's Cut, Live, Remastered, …).
 
 **Get it:** download the latest installer from the [Releases](../../releases/latest)
-page, then follow [Installing](/wiki/Standalone-Installing).
+page, then follow [Installing](/Beldwain/RipNETMedia-Standalone/wiki/Standalone-Installing).
 
 **Need:** 64-bit Windows 10 or 11.
 
