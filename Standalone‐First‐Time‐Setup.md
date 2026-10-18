@@ -20,7 +20,9 @@ and music CDs into tidy digital files on your computer or home network.
 
 Click **Get started**.
 
-![Wizard step 1 – Welcome](<img width="620" height="840" alt="wizard-1-welcome" src="https://github.com/user-attachments/assets/bcb29038-a410-498c-9dc8-75bcabdb5872" />)
+![Wizard step 1 – Welcome](<img width="620" height="840" alt="wizard-1-welcome" src="https://github.com/user-attachments/assets/29f7a259-3fbf-463a-b48d-8e5bdfc3de59" />)
+<img width="620" height="840" alt="wizard-1-welcome" src="https://github.com/user-attachments/assets/29f7a259-3fbf-463a-b48d-8e5bdfc3de59" />
+
 
 ---
 
@@ -35,6 +37,7 @@ a drive later.
 
 
 ![Wizard step 2 – Disc drive](images/wizard-2-disc-drive.jpg)
+<img width="620" height="840" alt="wizard-2-disc-drive" src="https://github.com/user-attachments/assets/383ece1f-cafd-469d-9a91-621be3a10d71" />
 
 Click **Next**.
 
@@ -58,6 +61,7 @@ Anything already installed is found automatically, on any drive. If a program sh
 **Not found**, use its **Download** button, install it, then click **Re-check**.
 
 ![Wizard step 3 – Ripping programs](images/wizard-3-ripping-programs.jpg)
+<img width="620" height="840" alt="wizard-3-ripping-programs" src="https://github.com/user-attachments/assets/1814493e-7afc-4c86-9d16-d1d6d3d3ca2e" />
 
 Click **Next**.
 
@@ -87,6 +91,7 @@ at least one is recommended, but you can **Skip for now** and add it later from 
 **NAS Paths** page.
 
 ![Wizard step 4 – Where media goes, with a destination added and tested](images/wizard-4-destinations.jpg)
+<img width="620" height="840" alt="wizard-4-destinations" src="https://github.com/user-attachments/assets/8303464e-1058-45e6-8d26-0a76b4017f52" />
 
 Click **Next**.
 
@@ -109,6 +114,7 @@ Sensible defaults are already chosen — change them only if you want to.
   rather press a button to start each rip.
 
 ![Wizard step 5 – How to rip](images/wizard-5-how-to-rip.jpg)
+<img width="620" height="840" alt="wizard-5-how-to-rip" src="https://github.com/user-attachments/assets/64c012bd-8e1d-4a45-b9dc-b7774efe2cf8" />
 
 Click **Next**.
 
@@ -135,6 +141,7 @@ Paste in any keys you have, then click **Save and continue** — or **Skip for n
 and add them later from **Settings**.
 
 ![Wizard step 6 – Disc information](images/wizard-6-disc-information.jpg)
+<img width="620" height="840" alt="wizard-6-disc-information" src="https://github.com/user-attachments/assets/99e7cf54-2022-4372-82e2-8a91440da5ed" />
 
 ---
 
@@ -145,6 +152,7 @@ you can jump back and change anything. When it looks right, click
 **Looks good — finish**.
 
 ![Wizard step 7 – Review](images/wizard-7-review.jpg)
+<img width="620" height="840" alt="wizard-7-review" src="https://github.com/user-attachments/assets/1d03a3b0-99ec-421e-b262-c552ae85f1d9" />
 
 ---
 
@@ -158,6 +166,7 @@ You are ready. Click **Go to the dashboard**.
 - A disc that was already in the drive won't start until you do one of those.
 
 ![Wizard step 8 – All set](images/wizard-8-all-set.jpg)
+<img width="620" height="840" alt="wizard-8-all-set" src="https://github.com/user-attachments/assets/46dd1ae7-500d-450a-9420-4a8d0ed8e60f" />
 
 Next: **[Ripping your first disc](Standalone-Ripping-Your-First-Disc)**.
 
