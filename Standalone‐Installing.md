@@ -83,7 +83,7 @@ that RipNETMedia is for personal backups of discs you own. Read it and click
 ![First-run disclaimer on the dashboard](https://github.com/user-attachments/assets/1ac627a2-f394-4fd7-baf6-51c398fbc509)
 
 After that, the first-time setup wizard begins — see
-**[First-time setup](Standalone-First-Time-Setup)**.
+**[First-time setup](/Beldwain/RipNETMedia-Standalone/wiki/Standalone-First-Time-Setup)**.
 
 ## "Start with Windows"
 
