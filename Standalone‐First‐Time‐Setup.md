@@ -20,7 +20,7 @@ and music CDs into tidy digital files on your computer or home network.
 
 Click **Get started**.
 
-![Wizard step 1 – Welcome](images/wizard-1-welcome.jpg)
+![Wizard step 1 – Welcome](<img width="620" height="840" alt="wizard-1-welcome" src="https://github.com/user-attachments/assets/bcb29038-a410-498c-9dc8-75bcabdb5872" />)
 
 ---
 
@@ -32,7 +32,6 @@ for example **Disc drive (F:)**. There is nothing to set up here.
 If it says no drive was found and you use an **external USB drive**, plug it in,
 switch it on, and click **Re-check**. You can still finish setup without one and add
 a drive later.
-
 
 
 ![Wizard step 2 – Disc drive](images/wizard-2-disc-drive.jpg)
