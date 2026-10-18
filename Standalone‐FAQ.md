@@ -23,7 +23,7 @@ itself — please point others to the official download page instead.
   conversion.
 - **MakeMKV** (for DVDs and Blu-rays) is a separate program you install yourself. It's
   free to use with a beta key that you refresh every month or two, or you can buy a
-  licence. See **[Your settings & backups](Standalone-Settings-and-Backups)**.
+  licence. See **[Your settings & backups](/Beldwain/RipNETMedia-Standalone/wiki/Standalone‐Settings‐and‐Backups)**.
 - **HandBrake** (optional, makes video smaller) is free.
 
 ### Does it work with Plex / Jellyfin / Kodi?
