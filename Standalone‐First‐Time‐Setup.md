@@ -89,7 +89,7 @@ You can add several (for example one for Movies, one for TV, one for Music). Add
 at least one is recommended, but you can **Skip for now** and add it later from the
 **NAS Paths** page.
 
-![Wizard step 4 – Where media goes, with a destination added and tested](https://github.com/user-attachments/assets/8303464e-1058-45e6-8d26-0a76b4017f52)
+![Wizard step 4 – Where media goes, with a destination added and tested](https://github.com/user-attachments/assets/d7e622bb-0ad0-4ce5-86d2-e182fc32ce8e)
 
 Click **Next**.
 
