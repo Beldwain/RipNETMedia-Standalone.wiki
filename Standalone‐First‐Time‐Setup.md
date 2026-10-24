@@ -148,7 +148,7 @@ A plain summary of every choice you made, with an **Edit** link beside each one 
 you can jump back and change anything. When it looks right, click
 **Looks good — finish**.
 
-![Wizard step 7 – Review](https://github.com/user-attachments/assets/1d03a3b0-99ec-421e-b262-c552ae85f1d9)
+![Wizard step 7 – Review](https://github.com/user-attachments/assets/a9446a7c-f68a-47fe-b626-3672ee39100e)
 
 
 ---
